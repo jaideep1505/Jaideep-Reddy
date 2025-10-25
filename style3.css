@@ -1,0 +1,143 @@
+ :root{
+      --accent:#47a3ea;
+      --muted:#6c757d;
+    }
+    body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";}
+    .hero{
+      background: url('../swim1.jpg') center/cover no-repeat;
+      min-height: 60vh; display:flex; align-items:center; color:rgb(56, 16, 185); position:relative;
+    }
+    .hero::after{content:""; position:absolute; inset:0; background:rgba(0,0,0,0.35);} 
+    .hero .container{position:relative; z-index:2
+    }
+     
+    .book-card{background:rgba(23, 171, 208, 0.95); padding:18px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    .section-title{margin:40px 0 24px}
+    .room-card img{height:180px; object-fit:cover; transition:transform .4s ease;}
+    .room-card{transition:transform .4s ease, box-shadow .4s ease;}
+    .gallery img{height:150px; object-fit:cover}
+    footer{background:#4fa3de; color:#e7dede;}
+    .footer-links a{color:#ddd; text-decoration:none}
+    .accent-btn{background-color: #2682d1;}
+    @media (max-width:767px){ .hero{min-height:40vh} }
+    /* CONTACT US SECTION */
+
+ 
+
+#contact h3 {
+  color: var(--accent);
+  margin-bottom: 30px;
+}
+
+#contact input,
+#contact textarea {
+  background-color: #222;
+  color: #f1f1f1;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+  color: #aaa;
+}
+
+.contact input:hover,
+.contact textarea:hover,
+.contact input:focus,
+.contact textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 8px rgba(244, 140, 6, 0.5);
+  outline: none;
+}
+
+.contact button {
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.contact button:hover {
+  background-color: #ffa500;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(244, 140, 6, 0.5);
+}
+
+
+      
+
+    .btn:hover {
+      transform: scale(1.05);
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+    .nav-link:hover {
+      color: var(--accent) !important;
+      transition: color 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      transition: all 0.4s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+    .card img:hover {
+      transform: scale(1.05);
+      transition: transform 0.4s ease;
+    }
+    .gallery img:hover {
+      filter: brightness(0.85);
+      transform: scale(1.05);
+      transition: all 0.4s ease;
+    }
+    .footer-links a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      transition: color 0.3s ease;
+    }
+    @media (min-width:1200px){
+.hero h1{font-size:3.5rem;}
+.hero p{font-size:1.3rem;}
+}
+
+
+@media (max-width:1199px) and (min-width:992px){
+.hero h1{font-size:2.8rem;}
+.hero p{font-size:1.1rem;}
+}
+
+
+@media (max-width:991px) and (min-width:768px){
+.hero{min-height:70vh;}
+.hero h1{font-size:2.4rem;}
+.hero p{font-size:1rem;}
+.room-card img{height:180px;}
+.card-body p{font-size:0.9rem;}
+}
+
+
+@media (max-width:767px){
+.navbar-brand{font-size:1.2rem;}
+.hero{min-height:60vh; padding:20px; background-position:center top;}
+.hero h1{font-size:1.8rem;}
+.hero p{font-size:0.95rem;}
+.btn{font-size:0.9rem; padding:8px 16px;}
+.room-card img{height:160px;}
+.card-body{padding:10px;}
+.gallery img{height:140px;}
+footer p{font-size:0.9rem;}
+.row{flex-direction:column;}
+}
+
+
+@media (max-width:480px){
+.hero h1{font-size:1.5rem;}
+.hero p{font-size:0.85rem;}
+.btn{font-size:0.8rem;}
+.hero{background-attachment:scroll;}
+}
